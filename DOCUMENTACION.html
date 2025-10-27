@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fast Shipping - Documentación</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #03172d;
+            background: #ffffff;
+            padding: 40px;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #1b5096 0%, #2f3e2d 100%);
+            color: white;
+            padding: 40px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 18px;
+            opacity: 0.9;
+        }
+
+        .toc {
+            background: #e6f3fb;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            border-left: 4px solid #1b5096;
+        }
+
+        .toc h2 {
+            color: #1b5096;
+            margin-bottom: 15px;
+        }
+
+        .toc ol {
+            margin-left: 20px;
+        }
+
+        .toc li {
+            margin: 8px 0;
+        }
+
+        h2 {
+            color: #1b5096;
+            font-size: 28px;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #1b5096;
+        }
+
+        h3 {
+            color: #2f3e2d;
+            font-size: 22px;
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+
+        h4 {
+            color: #1b5096;
+            font-size: 18px;
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        .feature-box {
+            background: #e6f3fb;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 4px solid #1b5096;
+        }
+
+        .feature-box ul {
+            list-style: none;
+            margin-left: 0;
+        }
+
+        .feature-box li {
+            padding: 8px 0;
+            padding-left: 30px;
+            position: relative;
+        }
+
+        .feature-box li:before {
+            content: "✅";
+            position: absolute;
+            left: 0;
+        }
+
+        .step-box {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 6px;
+            margin: 15px 0;
+            border-left: 4px solid #2f3e2d;
+        }
+
+        .code-block {
+            background: #2d2d2d;
+            color: #f8f8f2;
+            padding: 15px;
+            border-radius: 6px;
+            margin: 15px 0;
+            overflow-x: auto;
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+        }
+
+        .warning-box {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 6px;
+        }
+
+        .error-box {
+            background: #f8d7da;
+            border-left: 4px solid #dc3545;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 6px;
+        }
+
+        .success-box {
+            background: #d4edda;
+            border-left: 4px solid #28a745;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 6px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: white;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        th {
+            background: #1b5096;
+            color: white;
+            padding: 12px;
+            text-align: left;
+            font-weight: 600;
+        }
+
+        td {
+            padding: 12px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        tr:hover {
+            background: #f5f5f5;
+        }
+
+        .diagram {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            font-family: 'Courier New', monospace;
+            font-size: 13px;
+            overflow-x: auto;
+            white-space: pre;
+            border: 2px solid #1b5096;
+        }
+
+        .emoji {
+            font-size: 20px;
+        }
+
+        .page-break {
+            page-break-after: always;
+        }
+
+        ol, ul {
+            margin-left: 30px;
+            margin-bottom: 15px;
+        }
+
+        li {
+            margin: 8px 0;
+        }
+
+        .tip-box {
+            background: #d1ecf1;
+            border-left: 4px solid #17a2b8;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 6px;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 2px solid #1b5096;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <h1>📘 Fast Shipping</h1>
+    <p>Sistema de Registro y Envío de eBooks</p>
+    <p style="font-size: 14px; margin-top: 10px;">Documentación Completa v2.0</p>
+</div>
+
+<div class="toc">
+    <h2>📋 Índice</h2>
+    <ol>
+        <li>¿Qué es Fast Shipping?</li>
+        <li>¿Cómo funciona?</li>
+        <li>Configuración Inicial</li>
+        <li>Diagrama de Flujo del Sistema</li>
+        <li>Uso del Sistema</li>
+        <li>Sistema de Registro de Actividad</li>
+        <li>Solución de Problemas</li>
+    </ol>
+</div>
+
+<h2>🎯 ¿Qué es Fast Shipping?</h2>
+
+<p><strong>Fast Shipping</strong> es un sistema automatizado integrado con Google Sheets que simplifica la gestión de registros de usuarios y el envío masivo de eBooks personalizados.</p>
+
+<div class="feature-box">
+    <ul>
+        <li><strong>Importa automáticamente</strong> registros de usuarios desde Gmail</li>
+        <li><strong>Envía correos personalizados</strong> con un eBook de regalo</li>
+        <li><strong>Registra todas las actividades</strong> con fecha y hora</li>
+        <li><strong>Evita duplicados</strong> y correos repetidos</li>
+    </ul>
+</div>
+
+<h2>🔄 ¿Cómo funciona?</h2>
+
+<p>El sistema tiene <strong>2 funciones principales</strong>:</p>
+
+<h3>1️⃣ Importar Registros desde Gmail</h3>
+<p>Busca correos con el asunto "NUEVO REGISTRO" en tu Gmail, extrae el nombre y correo electrónico, y los guarda en una hoja de cálculo.</p>
+
+<h3>2️⃣ Enviar Correos de eBook</h3>
+<p>Lee la lista de registros y envía un correo personalizado con un enlace de descarga del eBook a cada persona que aún no lo ha recibido.</p>
+
+<div class="page-break"></div>
+
+<h2>⚙️ Configuración Inicial</h2>
+
+<h3>Paso 1: Crear tu Google Sheet</h3>
+<div class="step-box">
+    <ol>
+        <li>Abre Google Sheets</li>
+        <li>Crea una nueva hoja de cálculo</li>
+        <li>Nómbrala como prefieras (ej: "Fast Shipping - Registros")</li>
+    </ol>
+</div>
+
+<h3>Paso 2: Agregar el código</h3>
+<div class="step-box">
+    <ol>
+        <li>En tu Google Sheet, ve a <strong>Extensiones → Apps Script</strong></li>
+        <li>Borra todo el código que aparece por defecto</li>
+        <li>Copia y pega el código completo del archivo <code>code.gs</code></li>
+        <li>Guarda el proyecto (Ctrl/Cmd + S)</li>
+    </ol>
+</div>
+
+<h3>Paso 3: Configurar los IDs de Google Drive</h3>
+
+<p>Necesitas configurar 3 archivos en Google Drive:</p>
+
+<h4>🔹 eBook (PDF o documento)</h4>
+<div class="step-box">
+    <ol>
+        <li>Sube tu eBook a Google Drive</li>
+        <li>Haz clic derecho → <strong>Compartir</strong> → <strong>Cualquier persona con el enlace</strong></li>
+        <li>Copia el ID del enlace (la parte entre <code>/d/</code> y <code>/view</code>)</li>
+        <li>Ejemplo: <code>https://drive.google.com/file/d/1abc123xyz/view</code></li>
+        <li>El ID es: <code>1abc123xyz</code></li>
+    </ol>
+</div>
+
+<div class="code-block">
+const EBOOK_URL = "https://drive.google.com/uc?export=download&id=TU_ID_AQUI";
+</div>
+
+<h4>🔹 Logo de Fast Shipping</h4>
+<div class="step-box">
+    <ol>
+        <li>Sube tu logo (PNG recomendado)</li>
+        <li>Compártelo públicamente</li>
+        <li>Copia el ID del archivo</li>
+    </ol>
+</div>
+
+<div class="code-block">
+const LOGO_FILE_ID = "TU_ID_AQUI";
+</div>
+
+<h4>🔹 Imagen de Boxy (mascota)</h4>
+<div class="step-box">
+    <ol>
+        <li>Sube la imagen de Boxy</li>
+        <li>Compártelo públicamente</li>
+        <li>Copia el ID del archivo</li>
+    </ol>
+</div>
+
+<div class="code-block">
+const BOXY_FILE_ID = "TU_ID_AQUI";
+</div>
+
+<h4>🔹 Imagen de fondo (opcional)</h4>
+<div class="step-box">
+    <ol>
+        <li>Sube la imagen de fondo</li>
+        <li>Compártelo públicamente con "Ver"</li>
+        <li>Copia el ID del archivo</li>
+    </ol>
+</div>
+
+<div class="code-block">
+const BG_URL = "https://drive.google.com/uc?export=view&id=TU_ID_AQUI";
+</div>
+
+<h3>Paso 4: Configurar Gmail (opcional)</h3>
+<p>Si quieres cambiar el asunto del correo que busca (por defecto busca "NUEVO REGISTRO"):</p>
+
+<div class="code-block">
+const GMAIL_QUERY = 'subject:"TU_ASUNTO_AQUI"';
+</div>
+
+<h3>Paso 5: Autorizar permisos</h3>
+<div class="step-box">
+    <ol>
+        <li>En Apps Script, haz clic en el icono de ▶️ <strong>Ejecutar</strong></li>
+        <li>Selecciona la función <code>onOpen</code></li>
+        <li>Aparecerá un mensaje pidiendo permisos</li>
+        <li>Haz clic en <strong>Revisar permisos</strong></li>
+        <li>Selecciona tu cuenta de Google</li>
+        <li>Haz clic en <strong>Avanzado</strong> → <strong>Ir a [nombre del proyecto]</strong></li>
+        <li>Haz clic en <strong>Permitir</strong></li>
+    </ol>
+</div>
+
+<div class="success-box">
+    <strong>✅ ¡Listo!</strong><br>
+    Recarga tu Google Sheet y verás el nuevo menú <strong>📘 Fast Shipping</strong> en la barra superior.
+</div>
+
+<div class="page-break"></div>
+
+<h2>📊 Diagrama de Flujo del Sistema</h2>
+
+<h3>🔄 Proceso Completo</h3>
+
+<div class="diagram">
+┌─────────────────────────────────────────────────────────────┐
+│                    INICIO DEL SISTEMA                        │
+└─────────────────────┬───────────────────────────────────────┘
+                      │
+                      ▼
+        ┌─────────────────────────────┐
+        │  Usuario abre Google Sheet  │
+        └─────────────┬───────────────┘
+                      │
+                      ▼
+        ┌─────────────────────────────┐
+        │   Aparece menú Fast Shipping │
+        └─────────────┬───────────────┘
+                      │
+        ┌─────────────┴─────────────┐
+        │                           │
+        ▼                           ▼
+┌───────────────┐           ┌──────────────────┐
+│  IMPORTAR     │           │  ENVIAR CORREOS  │
+│  REGISTROS    │           │  DE EBOOK        │
+└───────┬───────┘           └────────┬─────────┘
+        │                            │
+        ▼                            ▼
+</div>
+
+<h3>📥 Flujo: IMPORTAR REGISTROS DESDE GMAIL</h3>
+
+<div class="diagram">
+1. Usuario hace clic en "Importar registros"
+   ▼
+2. Sistema registra: "Iniciando búsqueda..."
+   📝 LOG: INICIO
+   ▼
+3. Busca en Gmail correos con:
+   - Asunto: "NUEVO REGISTRO"
+   - Sin etiqueta: "FS/Procesado"
+   - Últimos 365 días
+   ▼
+4. Sistema registra: "Encontrados X hilos..."
+   📝 LOG: INFO
+   ▼
+5. Por cada correo:
+   - Extrae nombre y correo
+   - Verifica si ya existe
+   ▼
+6. Si NO existe:
+   - Agrega registro (Nombre, Correo, Estado: PENDIENTE)
+   ▼
+7. Sistema registra: "Nuevo registro agregado"
+   📝 LOG: REGISTRO
+   ▼
+8. Marca correo con etiqueta "FS/Procesado"
+   ▼
+9. Sistema registra: "Importación finalizada"
+   📝 LOG: FIN
+   ▼
+10. Muestra alerta con total de registros
+</div>
+
+<h3>📧 Flujo: ENVIAR CORREOS DE EBOOK</h3>
+
+<div class="diagram">
+1. Usuario hace clic en "Enviar correos de eBook"
+   ▼
+2. Sistema registra: "Iniciando envío..."
+   📝 LOG: INICIO
+   ▼
+3. Lee la hoja "Respuestas"
+   ▼
+4. Cuenta registros
+   📝 LOG: INFO
+   ▼
+5. Por cada registro:
+   - Lee nombre, correo, estado
+   ▼
+6. Si estado NO es "ENVIADO":
+   - Carga imágenes (Logo, Boxy)
+   ▼
+7. Genera HTML del correo personalizado
+   ▼
+8. Envía correo vía GmailApp
+   ▼
+9. Marca como ENVIADO en la hoja
+   ▼
+10. Sistema registra: "Correo enviado a..."
+    📝 LOG: ENVIO
+    ▼
+11. Sistema registra: "Proceso finalizado"
+    📝 LOG: FIN
+    ▼
+12. Muestra alerta con total enviados
+</div>
+
+<div class="page-break"></div>
+
+<h2>🚀 Uso del Sistema</h2>
+
+<h3>Importar Registros</h3>
+<div class="step-box">
+    <ol>
+        <li>Abre tu Google Sheet</li>
+        <li>Haz clic en el menú <strong>📘 Fast Shipping</strong></li>
+        <li>Selecciona <strong>"Importar registros desde Gmail"</strong></li>
+        <li>Espera a que termine el proceso</li>
+        <li>Verás una alerta con el resumen</li>
+    </ol>
+</div>
+
+<h3>Enviar Correos de eBook</h3>
+<div class="step-box">
+    <ol>
+        <li>Abre tu Google Sheet</li>
+        <li>Haz clic en el menú <strong>📘 Fast Shipping</strong></li>
+        <li>Selecciona <strong>"Enviar correos de eBook"</strong></li>
+        <li>Espera a que termine el proceso</li>
+        <li>Verás una alerta con el total de correos enviados</li>
+    </ol>
+</div>
+
+<h3>Revisar el Registro de Actividad</h3>
+<div class="step-box">
+    <ol>
+        <li>Abre tu Google Sheet</li>
+        <li>Busca la pestaña <strong>"Registro de actividad"</strong></li>
+        <li>Allí verás todos los logs con:
+            <ul>
+                <li>Fecha y hora exacta</li>
+                <li>Tipo de actividad</li>
+                <li>Mensaje descriptivo</li>
+            </ul>
+        </li>
+    </ol>
+</div>
+
+<h2>📝 Sistema de Registro de Actividad</h2>
+
+<h3>¿Qué registra el sistema?</h3>
+
+<p>El sistema crea automáticamente una hoja llamada <strong>"Registro de actividad"</strong> donde guarda todas las operaciones:</p>
+
+<table>
+    <thead>
+        <tr>
+            <th>Fecha y Hora</th>
+            <th>Tipo</th>
+            <th>Mensaje</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>2024-01-15 10:30:25</td>
+            <td>INICIO</td>
+            <td>🔍 Iniciando búsqueda e importación de registros desde Gmail</td>
+        </tr>
+        <tr>
+            <td>2024-01-15 10:30:28</td>
+            <td>INFO</td>
+            <td>📧 Encontrados 5 hilos de correo para procesar</td>
+        </tr>
+        <tr>
+            <td>2024-01-15 10:30:30</td>
+            <td>REGISTRO</td>
+            <td>➕ Nuevo registro agregado: Juan Pérez (juan@email.com)</td>
+        </tr>
+        <tr>
+            <td>2024-01-15 10:30:45</td>
+            <td>FIN</td>
+            <td>✅ Importación finalizada. Hilos revisados: 5, Nuevos registros: 3</td>
+        </tr>
+        <tr>
+            <td>2024-01-15 11:00:12</td>
+            <td>INICIO</td>
+            <td>📨 Iniciando proceso de envío de correos de eBook</td>
+        </tr>
+        <tr>
+            <td>2024-01-15 11:00:15</td>
+            <td>INFO</td>
+            <td>📋 Se encontraron 3 registros para revisar</td>
+        </tr>
+        <tr>
+            <td>2024-01-15 11:00:22</td>
+            <td>ENVIO</td>
+            <td>📧 Correo enviado exitosamente a: Juan Pérez (juan@email.com)</td>
+        </tr>
+        <tr>
+            <td>2024-01-15 11:00:45</td>
+            <td>FIN</td>
+            <td>✅ Proceso de envío finalizado. Total de correos enviados: 3</td>
+        </tr>
+    </tbody>
+</table>
+
+<h3>Tipos de Logs</h3>
+
+<table>
+    <thead>
+        <tr>
+            <th>Tipo</th>
+            <th>Descripción</th>
+            <th>Cuándo se usa</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>🟢 INICIO</td>
+            <td>Inicio de proceso</td>
+            <td>Al comenzar cualquier función principal</td>
+        </tr>
+        <tr>
+            <td>🔵 INFO</td>
+            <td>Información general</td>
+            <td>Para comunicar estados y conteos</td>
+        </tr>
+        <tr>
+            <td>🟡 REGISTRO</td>
+            <td>Nuevo registro</td>
+            <td>Cada vez que se agrega un nuevo contacto</td>
+        </tr>
+        <tr>
+            <td>📧 ENVIO</td>
+            <td>Correo enviado</td>
+            <td>Cada vez que se envía un correo exitosamente</td>
+        </tr>
+        <tr>
+            <td>🟢 FIN</td>
+            <td>Proceso terminado</td>
+            <td>Al finalizar cualquier función principal</td>
+        </tr>
+        <tr>
+            <td>🔴 ERROR</td>
+            <td>Error crítico</td>
+            <td>Cuando algo sale mal</td>
+        </tr>
+        <tr>
+            <td>🟠 ADVERTENCIA</td>
+            <td>Alerta</td>
+            <td>Para situaciones que requieren atención</td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="page-break"></div>
+
+<h2>🔧 Solución de Problemas</h2>
+
+<h3>❌ Error: "No existe la hoja Respuestas"</h3>
+<div class="error-box">
+    <strong>Problema:</strong> El sistema no encuentra la hoja "Respuestas"
+</div>
+<div class="success-box">
+    <strong>Solución:</strong>
+    <ul>
+        <li>Asegúrate de que tu hoja se llama exactamente "Respuestas"</li>
+        <li>O cambia el nombre en el código (línea 15): <code>const NOMBRE_HOJA = "TU_NOMBRE_DE_HOJA";</code></li>
+    </ul>
+</div>
+
+<h3>❌ No se importan registros de Gmail</h3>
+<div class="error-box">
+    <strong>Posibles causas:</strong>
+</div>
+<div class="warning-box">
+    <ol>
+        <li><strong>No hay correos con ese asunto</strong> → Verifica que los correos tengan el asunto "NUEVO REGISTRO"</li>
+        <li><strong>Ya están marcados como procesados</strong> → Busca la etiqueta "FS/Procesado" en Gmail</li>
+        <li><strong>Formato del correo incorrecto</strong> → El correo debe tener líneas con "nombre:" y "email:"</li>
+    </ol>
+</div>
+
+<div class="success-box">
+    <strong>Ejemplo de formato correcto del correo:</strong>
+    <div class="code-block" style="margin-top: 10px;">
+nombre: Juan Pérez
+email: juan@example.com
+    </div>
+</div>
+
+<h3>❌ Las imágenes no se ven en los correos</h3>
+<div class="error-box">
+    <strong>Problema:</strong> Los correos llegan pero sin imágenes
+</div>
+<div class="success-box">
+    <strong>Solución:</strong>
+    <ol>
+        <li>Verifica que los archivos estén compartidos como <strong>"Cualquier persona con el enlace"</strong></li>
+        <li>Verifica que los IDs sean correctos</li>
+        <li>Asegúrate de que sean archivos de imagen (PNG, JPG)</li>
+    </ol>
+</div>
+
+<h3>❌ Error de permisos</h3>
+<div class="error-box">
+    <strong>Problema:</strong> El sistema pide autorización
+</div>
+<div class="success-box">
+    <strong>Solución:</strong>
+    <ol>
+        <li>Ve a Apps Script</li>
+        <li>Ejecuta la función <code>onOpen</code> manualmente</li>
+        <li>Autoriza todos los permisos solicitados</li>
+    </ol>
+</div>
+
+<h3>📊 No aparece la hoja "Registro de actividad"</h3>
+<div class="tip-box">
+    <strong>Nota:</strong> La hoja se crea automáticamente la primera vez que ejecutas alguna función. Si no aparece, verifica que el código esté guardado correctamente.
+</div>
+
+<h2>📞 Estructura de las Hojas</h2>
+
+<p>Tu Google Sheet debe tener estas pestañas:</p>
+
+<h3>📄 Respuestas</h3>
+<table>
+    <thead>
+        <tr>
+            <th>Nombre</th>
+            <th>Correo</th>
+            <th>Estado</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Juan Pérez</td>
+            <td>juan@email.com</td>
+            <td>PENDIENTE</td>
+        </tr>
+        <tr>
+            <td>María García</td>
+            <td>maria@email.com</td>
+            <td>ENVIADO</td>
+        </tr>
+    </tbody>
+</table>
+
+<h3>📝 Registro de actividad</h3>
+<table>
+    <thead>
+        <tr>
+            <th>Fecha y Hora</th>
+            <th>Tipo</th>
+            <th>Mensaje</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>2024-01-15 10:30:25</td>
+            <td>INICIO</td>
+            <td>🔍 Iniciando búsqueda...</td>
+        </tr>
+        <tr>
+            <td>2024-01-15 10:30:30</td>
+            <td>REGISTRO</td>
+            <td>➕ Nuevo registro agregado...</td>
+        </tr>
+    </tbody>
+</table>
+
+<h2>💡 Consejos y Buenas Prácticas</h2>
+
+<div class="tip-box">
+    <ol>
+        <li><strong>Ejecuta primero "Importar registros"</strong> antes de enviar correos</li>
+        <li><strong>Revisa el "Registro de actividad"</strong> para monitorear todas las operaciones</li>
+        <li><strong>Haz una prueba</strong> enviando a un correo de prueba primero</li>
+        <li><strong>No elimines la etiqueta "FS/Procesado"</strong> en Gmail para evitar duplicados</li>
+        <li><strong>Mantén actualizado el eBook</strong> en Google Drive</li>
+        <li><strong>Revisa periódicamente</strong> que los archivos de Drive sigan compartidos</li>
+    </ol>
+</div>
+
+<h2>📈 Ventajas del Sistema</h2>
+
+<div class="feature-box">
+    <ul>
+        <li><strong>Automatización completa</strong> - No necesitas copiar y pegar manualmente</li>
+        <li><strong>Sin duplicados</strong> - El sistema verifica que no se repitan registros</li>
+        <li><strong>Trazabilidad total</strong> - Cada acción queda registrada con fecha y hora</li>
+        <li><strong>Correos personalizados</strong> - Cada persona recibe su nombre en el correo</li>
+        <li><strong>Fácil de usar</strong> - Solo dos clics desde el menú</li>
+        <li><strong>Sin costos adicionales</strong> - Todo funciona con herramientas gratuitas de Google</li>
+    </ul>
+</div>
+
+<h2>🎓 Glosario</h2>
+
+<table>
+    <thead>
+        <tr>
+            <th>Término</th>
+            <th>Definición</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><strong>Apps Script</strong></td>
+            <td>Plataforma de Google para automatizar Google Workspace</td>
+        </tr>
+        <tr>
+            <td><strong>GmailApp</strong></td>
+            <td>API de Google Apps Script para interactuar con Gmail</td>
+        </tr>
+        <tr>
+            <td><strong>SpreadsheetApp</strong></td>
+            <td>API para trabajar con Google Sheets</td>
+        </tr>
+        <tr>
+            <td><strong>DriveApp</strong></td>
+            <td>API para acceder a archivos de Google Drive</td>
+        </tr>
+        <tr>
+            <td><strong>Inline Images</strong></td>
+            <td>Imágenes incrustadas directamente en el correo</td>
+        </tr>
+        <tr>
+            <td><strong>Blob</strong></td>
+            <td>Objeto binario que representa un archivo (imagen, PDF, etc.)</td>
+        </tr>
+    </tbody>
+</table>
+
+<h2>📅 Historial de Cambios</h2>
+
+<div class="success-box">
+    <h4>Versión 2.0 (Actual)</h4>
+    <ul>
+        <li>✅ Sistema completo de registro de actividad</li>
+        <li>✅ Logs detallados por cada operación</li>
+        <li>✅ Hoja automática "Registro de actividad"</li>
+    </ul>
+</div>
+
+<div class="tip-box">
+    <h4>Versión 1.0</h4>
+    <ul>
+        <li>Importación de registros desde Gmail</li>
+        <li>Envío de correos con eBook</li>
+        <li>Prevención de duplicados</li>
+    </ul>
+</div>
+
+<div class="footer">
+    <h2>¡Gracias por usar Fast Shipping! 🚀📦</h2>
+    <p>Para soporte adicional, consulta la sección "Solución de Problemas" o revisa el "Registro de actividad" en tu Google Sheet.</p>
+    <p style="margin-top: 20px; font-size: 12px;">Documentación generada automáticamente | Fast Shipping v2.0</p>
+</div>
+
+</body>
+</html>
